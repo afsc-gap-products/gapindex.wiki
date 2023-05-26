@@ -59,9 +59,9 @@ subarea or the entire survey region is the calculated by summing the
 stratum-level estimates of total biomass and variance, respectively, that 
 make up the subarea/region.
 
-$$\hat B_{k} = \sum_{i=1}^I \hat B_{ik}$$
+$$\hat B_{k} = \sum\limits_{i=1}^I \hat B_{ik}$$
 
-$$Var(\hat B_{k}) = \sum_{i=1}^I Var(\hat B_{ik})$$
+$$Var(\hat B_{k}) = \sum\limits_{i=1}^I Var(\hat B_{ik})$$
 
 Total abundance ($\hat P_{k}$) is calculated similar to total biomass, 
 replacing weight-CPUE with numerical CPUE. 
@@ -80,7 +80,7 @@ length-frequency subsample to the total numbers of individuals per area swept
 ($\hat S_{ijk}$) to calculate the estimated number of individuals of sex $m$ 
 and length bin $l$ of taxon $k$ at station $j$ in stratum $i$ ($z_{ijklm}$).
 
-$$z_{ijklm} = \frac{s_{ijklm}} {\sum_{m=1}^3\sum_{l=1}^{L_{ijkm}} s_{ijklm} }$$
+$$z_{ijklm} = \frac{s_{ijklm}} {\sum\limits_{m=1}^3\sum\limits_{l=1}^{L_{ijkm}} s_{ijklm} }$$
 
 $$\hat S_{ijklm} = \hat S_{ijk} z_{ijklm}$$
 
@@ -88,7 +88,7 @@ Second, $\hat S_{ijklm}$ was expanded to the total estimated stratum-level
 numerical abundance to calculate the estimated number of individuals of sex 
 $m$ in length bin $l$ of taxon $k$ in stratum $i$ ($\hat P_{iklm}$)
 
-$$\hat P_{iklm} = \hat P_{ik} \frac{\sum_{j=1}^{n_i} \hat S_{ijklm}} {\sum_{j=1}^{n_i}\sum_{m=1}^3\sum_{l=1}^{L} \hat S_{ijklm} }$$
+$$\hat P_{iklm} = \hat P_{ik} \frac{\sum\limits_{j=1}^{n_i} \hat S_{ijklm}} {\sum\limits_{j=1}^{n_i}\sum\limits_{m=1}^3\sum\limits_{l=1}^{L} \hat S_{ijklm} }$$
 
 In the Bering Sea survey areas, only hauls with associated length-frequency 
 data are included in the size composition calculations. In the GOA and AI, 
@@ -105,25 +105,25 @@ collected, stratified by length bin (1 cm bins), sex, and management area.
 More recently, subsampling for ages are simply conducted randomly from the 
 length subsample from the haul. 
 
-$$y_{klmq} = \frac{v_{klmq}} {\sum_{q=1}^Q v_{klmq}}$$
+$$y_{klmq} = \frac{v_{klmq}} {\sum\limits_{q=1}^Q v_{klmq}}$$
 
 where $Q_{klm}$ is the oldest age of taxon $k$ in length bin $l$ and sex $m$. 
 
 $$\hat Y_{iklmq} = \hat P_{iklm}y_{klmq}$$
 
-<!-- $\hat Y_{ikmq} = \sum_{l=1}^L \hat P_{iklm}y_{klmq}$ -->
+<!-- $\hat Y_{ikmq} = \sum\limits_{l=1}^L \hat P_{iklm}y_{klmq}$ -->
 
 The mean length (mm) at age $q$ and sex $m$ for taxon $k$ in stratum $i$ 
 $D_{ikmq}$ is a weighted average length using distribution of $\hat Y_{iklmq}$ 
 across length bins as the weights. 
 
-$$\bar d_{ikmq} = \sum_{l=1}^L \hat Y_{iklmq}d_l$$
+$$\bar d_{ikmq} = \sum\limits_{l=1}^L \hat Y_{iklmq}d_l$$
 
 where $d_l$ is the length (mm) of length bin $l$
 
 with weighted variance
 
-$$Var(\bar d_{ikmq}) = \sum_{l=1}^L (\frac{Y_{iklmq}}{\sum_{l=1}^L Y_{iklmq}} (d_l - \bar d_{ikmq})^2)$$
+$$Var(\bar d_{ikmq}) = \sum\limits_{l=1}^L (\frac{Y_{iklmq}}{\sum\limits_{l=1}^L Y_{iklmq}} (d_l - \bar d_{ikmq})^2)$$
 
                                                 
                                                 
